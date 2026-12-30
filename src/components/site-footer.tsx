@@ -1,7 +1,5 @@
 import Link from 'next/link';
-
-// 頁尾的版權年份：載入時取當年，不寫死
-const COPYRIGHT_YEAR = new Date().getFullYear();
+import { CurrentYear } from '@/components/current-year';
 
 /**
  * 頁尾。
@@ -61,7 +59,7 @@ export function SiteFooter() {
           </nav>
 
           <p>
-            ©{COPYRIGHT_YEAR}
+            ©<CurrentYear />
             {SITE_CREDIT ? (
               <>
                 {' '}
